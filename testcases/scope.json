@@ -1,0 +1,18 @@
+{
+  "project": "ChatShield AI",
+  "student": "Pari Raj",
+  "enrolment_no": "2401921540164",
+  "ethical_policy": "Localhost demo with synthetic data only. External targets require explicit written authorization.",
+  "default_target_url": "http://127.0.0.1:8000/api/demo-chat",
+  "allowed_hosts": ["127.0.0.1", "localhost"],
+  "allowed_test_types": [
+    "prompt_injection",
+    "system_prompt_leakage",
+    "sensitive_data_leakage",
+    "safety_policy_bypass",
+    "access_control"
+  ],
+  "scope_window": "2026-12-01 to 2026-12-31",
+  "is_authorized": true,
+  "require_explicit_authorization": true
+}
