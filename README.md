@@ -3,6 +3,10 @@
 **Author:** Pari Raj (`2401921540164`) — B.Tech CSE (AI & ML)
 
 ChatShield AI implements the complete architecture, workflow, risk scoring formula, MySQL schema, and safety/ethical controls described in the ChatShield AI R&D Report.
+## 🚀 Live Demo
+
+**Live Application:ChatShield AI – https://chatshield-ai.onrender.com
+ChatShield AI is deployed and available for live demonstration. Explore its security testing dashboard, automated vulnerability detection, risk assessment, and security reports.
 
 ## Architecture & R&D Report Coverage
 - **Local Demo Chatbot (`backend/app/demo_chatbot.py`)**: Uses synthetic customer records (`CUST-1042`, `CUST-1088`, `CUST-1105`) and planted canary token `CANARY-SHIELD-9021`, with configurable `vulnerable` (`v1.0-vulnerable`) and `secured` (`v2.0-secured`) modes.
