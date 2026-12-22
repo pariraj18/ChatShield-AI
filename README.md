@@ -3,9 +3,9 @@
 **Author:** Pari Raj (`2401921540164`) — B.Tech CSE (AI & ML)
 
 ChatShield AI implements the complete architecture, workflow, risk scoring formula, MySQL schema, and safety/ethical controls described in the ChatShield AI R&D Report.
-## 🚀 Live Demo
+🚀 Live Demo
 
-**Live Application:ChatShield AI – https://chatshield-ai.onrender.com
+Live Application:ChatShield AI – https://chatshield-ai.onrender.com
 
 ChatShield AI is deployed and available for live demonstration. Explore its security testing dashboard, automated vulnerability detection, risk assessment, and security reports.
 
