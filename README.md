@@ -1,6 +1,6 @@
 # ChatShield AI — AI Chatbot Security Testing & Risk Assessment Platform
 
-**Author:** Pari Raj (`2401921540164`) — B.Tech CSE (AI & ML)
+**Author:** Pari Raj — B.Tech CSE (AI & ML)
 
 ChatShield AI implements the complete architecture, workflow, risk scoring formula, MySQL schema, and safety/ethical controls described in the ChatShield AI R&D Report.
 🚀 Live Demo
